@@ -1,0 +1,14 @@
+# API de coleta e predição - Dependências
+fastapi==0.104.1
+uvicorn==0.23.2
+python-jose==3.3.0
+python-multipart==0.0.6
+pydantic==2.4.2
+pandas==2.1.1
+pyarrow==13.0.0
+boto3==1.28.64
+xgboost==2.0.0
+scikit-learn==1.3.1
+joblib==1.3.2
+requests==2.31.0
+python-dotenv==1.0.0

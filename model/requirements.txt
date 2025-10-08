@@ -1,0 +1,10 @@
+# Dependências para treinamento do modelo
+pandas==2.1.1
+numpy==1.24.3
+scikit-learn==1.3.1
+xgboost==2.0.0
+lightgbm==4.0.0
+joblib==1.3.2
+pyarrow==13.0.0
+boto3==1.28.64
+python-dotenv==1.0.0

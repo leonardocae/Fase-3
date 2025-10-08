@@ -1,0 +1,26 @@
+{
+  "Name": "B3StockETLJob",
+  "Role": "arn:aws:iam::ACCOUNT_ID:role/GlueETLRole",
+  "ExecutionProperty": {
+    "MaxConcurrentRuns": 1
+  },
+  "Command": {
+    "Name": "glueetl",
+    "ScriptLocation": "s3://BUCKET_NAME/scripts/glue_etl.py",
+    "PythonVersion": "3"
+  },
+  "DefaultArguments": {
+    "--job-language": "python",
+    "--job-bookmark-option": "job-bookmark-enable",
+    "--enable-metrics": "true",
+    "--enable-continuous-cloudwatch-log": "true",
+    "--source_path": "s3://BUCKET_NAME/b3/bronze/",
+    "--target_silver_path": "s3://BUCKET_NAME/b3/silver/",
+    "--target_gold_path": "s3://BUCKET_NAME/b3/gold/"
+  },
+  "MaxRetries": 2,
+  "Timeout": 60,
+  "WorkerType": "G.1X",
+  "NumberOfWorkers": 2,
+  "GlueVersion": "3.0"
+}
